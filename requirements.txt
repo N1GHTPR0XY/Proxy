@@ -1,0 +1,10 @@
+google-genai
+SpeechRecognition
+edge-tts
+pygame
+pyaudio
+python-dotenv
+pillow
+psutil
+rich
+requests
